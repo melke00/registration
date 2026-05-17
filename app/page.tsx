@@ -5,7 +5,7 @@ import { useState } from "react"
 export default function Home(){
 
   const [ task, setTask] = useState("");
-  const[listofTask, setListoftask] = useState([]);
+  const[listofTask, setListoftask] = useState<string[]>([]);
 
   function addTask(){
     setListoftask( prev => [...prev, task]);
